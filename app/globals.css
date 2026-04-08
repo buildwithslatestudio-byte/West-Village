@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #C9A84C;
+  --charcoal: #1A1A1A;
+  --ivory: #FAF8F2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF8F2;
+  color: #1A1A1A;
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-charcoal-900 text-ivory-100 px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 hover:bg-gold-400 hover:text-charcoal-900;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-charcoal-900 text-charcoal-900 px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 hover:bg-charcoal-900 hover:text-ivory-100;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold-400 text-charcoal-900 px-8 py-4 text-sm tracking-widest uppercase font-medium transition-all duration-300 hover:bg-gold-500;
+  }
+
+  .section-label {
+    @apply text-gold-400 text-xs tracking-ultra-wide uppercase font-medium mb-4;
+  }
+
+  .section-title {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl font-light text-charcoal-900 leading-tight;
+  }
+
+  .divider-gold {
+    @apply w-12 h-px bg-gold-400 my-6;
+  }
+}
+
+/* Animate on scroll utility */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9A84C;
+}
+
+/* Texture overlay */
+.texture-overlay {
+  position: relative;
+}
+
+.texture-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+}
