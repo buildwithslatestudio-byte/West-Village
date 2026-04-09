@@ -48,7 +48,7 @@ export default function AboutPage() {
             </div>
             <div className="relative h-80 lg:h-[520px]">
               <Image
-                src="https://images.unsplash.com/photo-1605289982774-9a6fef564df8?w=800&q=85"
+                src="https://lh3.googleusercontent.com/p/AF1QipNDyJkltVit0wAmHqpgGoJ30XE8_3ahFTTAGS0M=s1360-w1360-h1020-rw"
                 alt="Tailoring studio interior"
                 fill
                 className="object-cover object-top"
