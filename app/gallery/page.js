@@ -45,28 +45,7 @@ const galleryImages = [
     src: 'https://images.unsplash.com/photo-1512353087810-25dfcd100962?w=600&q=85',
     alt: 'Fabric selection',
     category: 'Fabric & Material',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=600&q=85',
-    alt: 'Wedding attire',
-    category: 'Wedding Attire',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1605289982774-9a6fef564df8?w=600&q=85',
-    alt: 'Tailor studio',
-    category: 'Our Studio',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1535207010348-71e47296838a?w=600&q=85',
-    alt: 'Sewing detail',
-    category: 'Craftsmanship',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=85',
-    alt: 'Fashion tailoring',
-    category: 'Fashion',
-    span: 'md:col-span-2',
-  },
+  }
 ]
 
 export default function GalleryPage() {
